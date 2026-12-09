@@ -17,11 +17,12 @@ opt.cursorline = true
 opt.signcolumn = "yes"
 opt.scrolloff = 12
 opt.winborder = 'rounded'
-vim.opt.shiftround = true
+opt.shiftround = true
 opt.title = true
 opt.showbreak = '↪'
 opt.breakindent = true
 opt.completeopt:append 'popup'
+opt.list = true
 
 -- Busca
 opt.ignorecase = true

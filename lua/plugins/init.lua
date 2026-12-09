@@ -26,6 +26,7 @@ local modules = {
   "completion",
   "conform",
   "gitsigns",
+  "indent-blankline",
   "lazygit",
   "autopairs",
   "markdown",
