@@ -21,7 +21,8 @@ opt.shiftround = true
 opt.title = true
 opt.showbreak = '↪'
 opt.breakindent = true
-opt.completeopt:append 'popup'
+-- opt.completeopt:append 'popup'
+opt.completeopt = 'menuone,noselect,noinsert'
 opt.list = true
 
 -- Busca
@@ -36,13 +37,13 @@ opt.clipboard = "unnamedplus"
 opt.updatetime = 250
 opt.undofile = true
 opt.confirm = true
-vim.opt.updatetime = 400
+opt.updatetime = 400
 
 -- dobrar/recolher blocos
-vim.opt.foldmethod = 'expr'
-vim.opt.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
-vim.opt.foldlevel = 99
-vim.opt.foldlevelstart = 99
+opt.foldmethod = 'expr'
+opt.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
+opt.foldlevel = 99
+opt.foldlevelstart = 99
 
 -- Linha guia de coluna
 opt.colorcolumn = "79"
